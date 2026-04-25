@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Busana Muslim - Inspirasi Muslimadani</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Reset Dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navigasi & Header (Flexbox) */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 600;
+            color: #1a5c40; /* Warna hijau khas Islami/Muslimadani */
+            text-decoration: none;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #555;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #1a5c40;
+        }
+
+        .cart-btn {
+            background-color: #1a5c40;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 92, 64, 0.8), rgba(26, 92, 64, 0.8)), url('https://via.placeholder.com/1200x400') center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+        }
+
+        /* Layout Utama (CSS Grid) */
+        main {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 28px;
+            color: #1a5c40;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        /* Grid Produk yang Responsif */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        /* Komponen Kartu Produk */
+        .product-card {
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+            padding-bottom: 20px;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-bottom: 1px solid #eee;
+        }
+
+        .product-info {
+            padding: 15px;
+        }
+
+        .product-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .product-price {
+            color: #d9534f;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .add-to-cart {
+            background-color: transparent;
+            color: #1a5c40;
+            border: 2px solid #1a5c40;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .add-to-cart:hover {
+            background-color: #1a5c40;
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a5c40;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">TokoMuslim</a>
+            <nav>
+                <ul>
+                    <li><a href="#">Beranda</a></li>
+                    <li><a href="#featured-products">Koleksi Kurta</a></li>
+                    <li><a href="#new-arrivals">Terbaru</a></li>
+                    <li><a href="#">Tentang Kami</a></li>
+                </ul>
+            </nav>
+            <button class="cart-btn">Keranjang (0)</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Koleksi Busana Muslim Pria Modern</h1>
+        <p>Tampil elegan dan syar'i dengan balutan koko, kurta, dan gamis berkualitas premium.</p>
+        <button class="cart-btn">Belanja Sekarang</button>
+    </section>
+
+    <main>
+        
+        <section id="featured-products">
+            <h2 class="section-title">Produk Terlaris</h2>
+            
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/250x250?text=Koko+Kurta" alt="Koko Kurta Al-Fatih">
+                    <div class="product-info">
+                        <h3 class="product-title">Koko Kurta Al-Fatih</h3>
+                        <span class="product-price">Rp 225.000</span>
+                        <button class="add-to-cart">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/250x250?text=Sirwal+Kantor" alt="Sirwal Chino Modern">
+                    <div class="product-info">
+                        <h3 class="product-title">Sirwal Chino Modern</h3>
+                        <span class="product-price">Rp 185.000</span>
+                        <button class="add-to-cart">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/250x250?text=Gamis+Pria" alt="Gamis Pria Oman">
+                    <div class="product-info">
+                        <h3 class="product-title">Gamis Pria Oman</h3>
+                        <span class="product-price">Rp 299.000</span>
+                        <button class="add-to-cart">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/250x250?text=Kemeja+Koko" alt="Kemeja Koko Lengan Pendek">
+                    <div class="product-info">
+                        <h3 class="product-title">Kemko Casual Premium</h3>
+                        <span class="product-price">Rp 195.000</span>
+                        <button class="add-to-cart">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="new-arrivals">
+            <h2 class="section-title">Kedatangan Baru</h2>
+            
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/250x250?text=Peci+Rajut" alt="Peci Rajut Premium">
+                    <div class="product-info">
+                        <h3 class="product-title">Peci Rajut Turki</h3>
+                        <span class="product-price">Rp 45.000</span>
+                        <button class="add-to-cart">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/250x250?text=Jubah+Hoodie" alt="Jubah Hoodie">
+                    <div class="product-info">
+                        <h3 class="product-title">Jubah Hoodie Sporty</h3>
+                        <span class="product-price">Rp 310.000</span>
+                        <button class="add-to-cart">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TokoMuslim by Mahasiswa Informatika. Hak Cipta Dilindungi.</p>
+    </footer>
+
+</body>
+</html>
